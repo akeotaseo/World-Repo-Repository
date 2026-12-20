@@ -504,7 +504,7 @@ Program Addons:
     </extension>
 </addon>
 
-<addon id="repository.acestream-channels" name="[COLOR FF00FFFF]Gunter25 Addons[/COLOR]" version="1.2.0" provider-name="Gunter25">
+<addon id="repository.acestream-channels" name="[COLOR FF00FFFF]Gunter25 Addons[/COLOR]" version="1.2.4" provider-name="Gunter25">
     <extension point="xbmc.addon.repository" name="Gunter25 Addons">
         <dir>
             <info compressed="false">https://gunter257.github.io/repoachannels/addons.xml</info>
@@ -852,7 +852,7 @@ Program Addons:
 </addon>
 
 <!-- Points Kodi at the AniVerse update feed (DEC-038/039). REPO_URL in tools/build.py must match. -->
-<addon id="repository.aniverse" name="AniVerse Repository" version="1.0.1" provider-name="AniVerse">
+<addon id="repository.aniverse" name="AniVerse Repository" version="1.0.2" provider-name="AniVerse">
   <extension point="xbmc.addon.repository" name="AniVerse Repository">
     <dir minversion="19.0.0">
       <info compressed="false">https://chiefabs6-ops.github.io/aniverse-repo/addons.xml</info>
@@ -868,7 +868,7 @@ Program Addons:
     <license>Personal use</license>
     <assets>
       <icon>aniverse-icon.png</icon>
-      <fanart>fanart.png</fanart>
+      <fanart>fanart.jpg</fanart>
     </assets>
   </extension>
 </addon>
@@ -1776,7 +1776,7 @@ Changes for Kodi 17 (Krypton): Repo is multi-dir based again (for now)</news>
 	</extension>
 </addon>
 
-<addon id="repository.CrashX" name="CrashX Repository" provider-name="Team [COLOR green]C[COLOR white]rash[/COLOR][COLOR green]X[/COLOR]" version="0.0.9">
+<addon id="repository.CrashX" name="CrashX Repository" provider-name="Team [COLOR green]C[COLOR white]rash[/COLOR][COLOR green]X[/COLOR]" version="1.0.0">
 	<extension point="xbmc.addon.repository" name="CrashX Repository">
 		<dir minversion="18.9.000" maxversion="21.9.900">
             <info compressed="false">https://teamcrashx.github.io/repo/addons.xml</info>
@@ -2478,7 +2478,7 @@ Kodi is a registered trademark of the XBMC Foundation. We are not connected to o
 	</extension>
 </addon>
 
-<addon id="repository.enigmawiz" name="[COLOR cyan]Enigma[/COLOR] Repo" version="2.1.8" provider-name="Enigma Repo">
+<addon id="repository.enigmawiz" name="[COLOR cyan]Enigma[/COLOR] Repo" version="2.1.9" provider-name="Enigma Repo">
 <extension point="xbmc.addon.repository" name="Enigma Repo">
 <dir>
 <info compressed="false">https://team-enigma.xyz/repo/zips/addons.xml</info>
@@ -2491,7 +2491,13 @@ Kodi is a registered trademark of the XBMC Foundation. We are not connected to o
 <checksum>https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml.md5</checksum>
 <datadir zip="true">https://raw.githubusercontent.com/Gujal00/smrzips/master/zips/</datadir>
 </dir>
-<dir><info compressed="false">https://the-hermit.com/_repo/reauthorize/addons.xml</info><checksum>https://the-hermit.com/_repo/reauthorize/addonsmd5.txt</checksum><datadir zip="true">https://the-hermit.com/_repo/</datadir><hashes>false</hashes></dir></extension>
+<dir>
+			<info compressed="false">https://the-hermit.com/_repo/addons.xml</info>
+			<checksum>https://the-hermit.com/_repo/addonsmd5.txt</checksum>
+			<datadir zip="true">https://the-hermit.com/_repo/</datadir>
+					<hashes>false</hashes>
+		</dir>
+</extension>
 <extension point="xbmc.addon.metadata">
 <summary lang="en_GB">Enigma Repository</summary>
 <description lang="en_GB">The Enigma Repo</description>
@@ -3736,9 +3742,9 @@ Kodi is a registered trademark of the XBMC Foundation. We are not connected to o
     </extension>
 </addon>
 
-<addon id="repository.kus.allinone" name="[COLORdeepskyblue]K.U.S[/COLOR] AllInOne Repository" version="3.8" provider-name="[COLORdeepskyblue]K.U.S Team[/COLOR]">
+<addon id="repository.kus.allinone" name="[COLORdeepskyblue]K.U.S[/COLOR] AllInOne Repository" version="3.9" provider-name="[COLORdeepskyblue]K.U.S Team[/COLOR]">
 	<extension point="xbmc.addon.repository" name="K.U.S AllInOne Repository">
-        <dir minversion="19.0.0" maxversion="22.0.0">
+        <dir minversion="19.0.0" maxversion="23.9.9">
             <info compressed="false">https://kodi-unlimited-support.de/repo/data/addons.xml.gz</info>
             <checksum verify="sha256">https://kodi-unlimited-support.de/repo/data/addons.xml.gz.sha256</checksum>
             <datadir zip="true">https://kodi-unlimited-support.de/repo/data</datadir>
@@ -7330,6 +7336,36 @@ v1.0
 			<fanart>fanart.jpg</fanart>
         </assets>
 	</extension>
+</addon>
+
+<addon id="repository.vseryi4kodi"
+       name="XxSeRyIxX4Kodi Repository"
+       version="1.0.1"
+       provider-name="XxSeRyIxX">
+    <requires>
+        <import addon="xbmc.addon" version="12.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.repository" name="XxSeRyIxX4Kodi Repository">
+        <dir>
+            <info compressed="false">https://xxseryixx.github.io/kodi/addons.xml</info>
+            <checksum>https://xxseryixx.github.io/kodi/addons.xml.md5</checksum>
+            <datadir zip="true">https://xxseryixx.github.io/kodi/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <summary lang="en_GB">Repository for XxSeRyIxX Kodi add-ons</summary>
+        <summary lang="es_ES">Repositorio para los add-ons de Kodi de XxSeRyIxX</summary>
+        <description lang="en_GB">Install and update XxSeRyIxX Kodi add-ons (Stremio2Kodi, Emoji Fonts) from this repository.</description>
+        <description lang="es_ES">Instala y actualiza los add-ons de Kodi de XxSeRyIxX (Stremio2Kodi, Emoji Fonts) desde este repositorio.</description>
+        <source>https://github.com/XxSeRyIxX/kodi</source>
+        <news>v1.0.1
+- Moved to xxseryixx.github.io/kodi after the GitHub account rename
+- New icon</news>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
 </addon>
 
 <addon id="repository.vstream"
